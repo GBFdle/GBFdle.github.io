@@ -1,14 +1,14 @@
 {
     "title": {
-        "element": "Dark",
+        "element": "Light",
         "rarity": "SSR",
-        "name": "Marquiares",
-        "series": null,
-        "weapon": "Staff",
-        "id": "3040108000",
-        "race": "Harvin",
+        "name": "Noa",
+        "series": "grand",
+        "weapon": "Staff,Gun",
+        "id": "3040255000",
+        "race": "Primal",
         "gender": "m",
         "release date__precision": "1",
-        "release_date": "2017-01-20"
+        "release_date": "2019-12-31"
     }
 }
