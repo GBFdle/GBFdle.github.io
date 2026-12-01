@@ -1,14 +1,14 @@
 {
     "title": {
-        "element": "Light",
+        "element": "Water",
         "rarity": "SSR",
-        "name": "Noa",
-        "series": "grand",
-        "weapon": "Staff,Gun",
-        "id": "3040255000",
-        "race": "Primal",
-        "gender": "m",
+        "name": "Cagliostro",
+        "series": "summer",
+        "weapon": "Staff",
+        "id": "3040225000",
+        "race": "Human",
+        "gender": "f",
         "release date__precision": "1",
-        "release_date": "2019-12-31"
+        "release_date": "2019-07-17"
     }
 }
