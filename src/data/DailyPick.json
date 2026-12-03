@@ -1,14 +1,14 @@
 {
     "title": {
-        "element": "Earth",
+        "element": "Water",
         "rarity": "SSR",
-        "name": "Threo",
-        "series": "eternals",
-        "weapon": "Axe,Sabre",
-        "id": "3040032000",
-        "race": "Draph",
+        "name": "Arulumaya",
+        "series": "holiday",
+        "weapon": "Staff",
+        "id": "3040104000",
+        "race": "Harvin",
         "gender": "f",
         "release date__precision": "1",
-        "release_date": "2015-04-16"
+        "release_date": "2016-12-19"
     }
 }
