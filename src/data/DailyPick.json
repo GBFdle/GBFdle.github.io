@@ -1,14 +1,14 @@
 {
     "title": {
-        "element": "Wind",
+        "element": "Earth",
         "rarity": "SSR",
-        "name": "Estarriola",
-        "series": "evokers",
-        "weapon": "Staff",
-        "id": "3040163000",
-        "race": "Harvin",
+        "name": "Aletheia",
+        "series": null,
+        "weapon": "Sabre,Katana",
+        "id": "3040002000",
+        "race": "Human",
         "gender": "m",
         "release date__precision": "1",
-        "release_date": "2019-03-10"
+        "release_date": "2014-04-16"
     }
 }
