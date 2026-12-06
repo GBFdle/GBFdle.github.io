@@ -1,14 +1,14 @@
 {
     "title": {
-        "element": "Earth",
+        "element": "Dark",
         "rarity": "SSR",
-        "name": "Aletheia",
+        "name": "Cagliostro",
         "series": null,
-        "weapon": "Sabre,Katana",
-        "id": "3040002000",
+        "weapon": "Staff",
+        "id": "3040120000",
         "race": "Human",
-        "gender": "m",
+        "gender": "f",
         "release date__precision": "1",
-        "release_date": "2014-04-16"
+        "release_date": "2017-04-30"
     }
 }
