@@ -1,14 +1,14 @@
 {
     "title": {
-        "element": "Water",
+        "element": "Fire",
         "rarity": "SSR",
-        "name": "Europa",
-        "series": "summer",
-        "weapon": "Staff",
-        "id": "3040226000",
-        "race": "Primal",
-        "gender": "f",
+        "name": "Kyojuro Rengoku",
+        "series": "tie-in",
+        "weapon": "Katana",
+        "id": "3040309000",
+        "race": "Human",
+        "gender": "m",
         "release date__precision": "1",
-        "release_date": "2019-07-31"
+        "release_date": "2020-12-08"
     }
 }
