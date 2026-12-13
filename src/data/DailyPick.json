@@ -1,14 +1,14 @@
 {
     "title": {
-        "element": "Fire",
+        "element": "Earth",
         "rarity": "SSR",
-        "name": "Kyojuro Rengoku",
-        "series": "tie-in",
-        "weapon": "Katana",
-        "id": "3040309000",
+        "name": "Beatrix",
+        "series": null,
+        "weapon": "Sabre",
+        "id": "3040328000",
         "race": "Human",
-        "gender": "m",
+        "gender": "f",
         "release date__precision": "1",
-        "release_date": "2020-12-08"
+        "release_date": "2021-03-16"
     }
 }
