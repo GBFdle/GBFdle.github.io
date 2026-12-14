@@ -1,14 +1,14 @@
 {
     "title": {
-        "element": "Earth",
+        "element": "Wind",
         "rarity": "SSR",
-        "name": "Beatrix",
-        "series": null,
-        "weapon": "Sabre",
-        "id": "3040328000",
-        "race": "Human",
-        "gender": "f",
+        "name": "Cinnamoroll and Pompompurin",
+        "series": "tie-in",
+        "weapon": "Melee",
+        "id": "3040457000",
+        "race": "Other",
+        "gender": "m",
         "release date__precision": "1",
-        "release_date": "2021-03-16"
+        "release_date": "2023-04-01"
     }
 }
