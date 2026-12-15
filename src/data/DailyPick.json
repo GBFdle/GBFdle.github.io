@@ -1,14 +1,14 @@
 {
     "title": {
-        "element": "Wind",
+        "element": "Light",
         "rarity": "SSR",
-        "name": "Cinnamoroll and Pompompurin",
-        "series": "tie-in",
-        "weapon": "Melee",
-        "id": "3040457000",
-        "race": "Other",
+        "name": "Siegfried",
+        "series": "fantasy",
+        "weapon": "Sabre,Katana",
+        "id": "3040485000",
+        "race": "Human",
         "gender": "m",
         "release date__precision": "1",
-        "release_date": "2023-04-01"
+        "release_date": "2023-09-30"
     }
 }
