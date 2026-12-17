@@ -1,13 +1,13 @@
 {
     "title": {
-        "element": "Fire",
+        "element": "Dark",
         "rarity": "SSR",
-        "name": "Athena",
+        "name": "Eustace",
         "series": null,
-        "weapon": "Spear",
-        "id": "3040202000",
-        "race": "Primal",
-        "gender": "f",
+        "weapon": "Gun,Dagger",
+        "id": "3040198000",
+        "race": "Erune",
+        "gender": "m",
         "release date__precision": "1",
         "release_date": "2018-12-31"
     }
