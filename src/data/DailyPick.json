@@ -1,14 +1,14 @@
 {
     "title": {
-        "element": "Earth",
+        "element": "Light",
         "rarity": "SSR",
-        "name": "Magisa",
-        "series": "holiday",
-        "weapon": "Staff,Melee",
-        "id": "3040247000",
+        "name": "Bobobo-bo Bo-bobo",
+        "series": "tie-in",
+        "weapon": "Melee,Staff",
+        "id": "3040331000",
         "race": "Human",
-        "gender": "f",
+        "gender": "m",
         "release date__precision": "1",
-        "release_date": "2019-11-30"
+        "release_date": "2021-04-01"
     }
 }
