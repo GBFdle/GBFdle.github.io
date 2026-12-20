@@ -2,13 +2,13 @@
     "title": {
         "element": "Light",
         "rarity": "SSR",
-        "name": "Bobobo-bo Bo-bobo",
+        "name": "Cure Black and Cure White",
         "series": "tie-in",
-        "weapon": "Melee,Staff",
-        "id": "3040331000",
+        "weapon": "Melee",
+        "id": "3040188000",
         "race": "Human",
-        "gender": "m",
+        "gender": "f",
         "release date__precision": "1",
-        "release_date": "2021-04-01"
+        "release_date": "2018-10-14"
     }
 }
