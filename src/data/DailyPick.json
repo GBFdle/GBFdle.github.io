@@ -1,14 +1,14 @@
 {
     "title": {
-        "element": "Light",
+        "element": "Wind",
         "rarity": "SSR",
-        "name": "Cure Black and Cure White",
-        "series": "tie-in",
-        "weapon": "Melee",
-        "id": "3040188000",
-        "race": "Human",
+        "name": "Yuisis",
+        "series": null,
+        "weapon": "Sabre,Katana",
+        "id": "3040105000",
+        "race": "Erune",
         "gender": "f",
         "release date__precision": "1",
-        "release_date": "2018-10-14"
+        "release_date": "2016-12-31"
     }
 }
