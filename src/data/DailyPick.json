@@ -1,14 +1,14 @@
 {
     "title": {
-        "element": "Wind",
+        "element": "Dark",
         "rarity": "SSR",
-        "name": "Yuisis",
-        "series": null,
-        "weapon": "Sabre,Katana",
-        "id": "3040105000",
-        "race": "Erune",
+        "name": "Rei",
+        "series": "grand",
+        "weapon": "Staff,Katana",
+        "id": "3040265000",
+        "race": "Harvin",
         "gender": "f",
         "release date__precision": "1",
-        "release_date": "2016-12-31"
+        "release_date": "2020-02-29"
     }
 }
