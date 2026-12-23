@@ -2,13 +2,13 @@
     "title": {
         "element": "Dark",
         "rarity": "SSR",
-        "name": "Rei",
-        "series": "grand",
-        "weapon": "Staff,Katana",
-        "id": "3040265000",
-        "race": "Harvin",
-        "gender": "f",
+        "name": "Lucius",
+        "series": null,
+        "weapon": "Sabre,Katana",
+        "id": "3040254000",
+        "race": "Human",
+        "gender": "m",
         "release date__precision": "1",
-        "release_date": "2020-02-29"
+        "release_date": "2019-12-31"
     }
 }
