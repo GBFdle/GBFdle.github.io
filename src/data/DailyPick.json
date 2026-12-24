@@ -1,14 +1,14 @@
 {
     "title": {
-        "element": "Dark",
+        "element": "Light",
         "rarity": "SSR",
-        "name": "Lucius",
-        "series": null,
-        "weapon": "Sabre,Katana",
-        "id": "3040254000",
+        "name": "Tweyen",
+        "series": "eternals",
+        "weapon": "Bow",
+        "id": "3040031000",
         "race": "Human",
-        "gender": "m",
+        "gender": "f",
         "release date__precision": "1",
-        "release_date": "2019-12-31"
+        "release_date": "2015-04-16"
     }
 }
