@@ -2,13 +2,13 @@
     "title": {
         "element": "Earth",
         "rarity": "SSR",
-        "name": "Orchid",
-        "series": null,
-        "weapon": "Dagger,Melee",
-        "id": "3040446000",
+        "name": "Helel ben Shalem",
+        "series": "holiday",
+        "weapon": "Spear,Staff",
+        "id": "3040497000",
         "race": "Other",
-        "gender": "f",
+        "gender": "o",
         "release date__precision": "1",
-        "release_date": "2023-01-31"
+        "release_date": "2023-12-17"
     }
 }
