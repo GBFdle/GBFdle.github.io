@@ -2,13 +2,13 @@
     "title": {
         "element": "Dark",
         "rarity": "SSR",
-        "name": "Eustace",
+        "name": "Cagliostro",
         "series": null,
-        "weapon": "Gun,Dagger",
-        "id": "3040198000",
-        "race": "Erune",
-        "gender": "m",
+        "weapon": "Staff",
+        "id": "3040120000",
+        "race": "Human",
+        "gender": "f",
         "release date__precision": "1",
-        "release_date": "2018-12-31"
+        "release_date": "2017-04-30"
     }
 }
