@@ -1,14 +1,14 @@
 {
     "title": {
-        "element": "Earth",
+        "element": "Dark",
         "rarity": "SSR",
-        "name": "Jamil",
+        "name": "Jessica",
         "series": null,
-        "weapon": "Dagger",
-        "id": "3040404000",
+        "weapon": "Gun",
+        "id": "3040423000",
         "race": "Human",
-        "gender": "m",
+        "gender": "f",
         "release date__precision": "1",
-        "release_date": "2022-05-31"
+        "release_date": "2022-09-19"
     }
 }
