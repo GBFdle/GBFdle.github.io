@@ -1,14 +1,14 @@
 {
     "title": {
-        "element": "Wind",
+        "element": "Earth",
         "rarity": "SSR",
-        "name": "Nami and Robin",
-        "series": "tie-in",
+        "name": "Dante and Freiheit",
+        "series": null,
         "weapon": "Staff,Melee",
-        "id": "3040418000",
+        "id": "3040205000",
         "race": "Human",
-        "gender": "f",
+        "gender": "m",
         "release date__precision": "1",
-        "release_date": "2022-09-14"
+        "release_date": "2019-01-31"
     }
 }
